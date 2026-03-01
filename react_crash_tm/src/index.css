@@ -1,0 +1,17 @@
+
+@import "tailwindcss";
+
+:root {
+  /* Your custom font family */
+  --font-family-sans: 'Roboto', 'sans-serif';
+}
+
+@layer utilities {
+  .grid-cols-70-30 {
+    grid-template-columns: 70% 28%;
+  }
+  
+  .grid-cols-70-28 {
+    grid-template-columns: 70% 28%;
+  }
+}
